@@ -1,0 +1,48 @@
+{
+  "Monday": [
+    {
+      "time": "10:00-12:00",
+      "course": "Physics I"
+    },
+    {
+      "time": "13:00-15:00",
+      "course": "Turkish Language I"
+    },
+    {
+      "time": "15:00-17:00",
+      "course": "Ataturk's Principles and History of Revolution I"
+    }
+  ],
+  "Tuesday": [
+    {
+      "time": "08:00-10:00",
+      "course": "Physics I"
+    },
+    {
+      "time": "13:00-15:00",
+      "course": "Introduction to AI and Data Engineering"
+    }
+  ],
+  "Wednesday": [
+    {
+      "time": "08:00-12:00",
+      "course": "Programming I"
+    }
+  ],
+  "Thursday": [
+    {
+      "time": "08:00-12:00",
+      "course": "Mathematics I"
+    }
+  ],
+  "Friday": [
+    {
+      "time": "09:00-12:00",
+      "course": "Computer Fundamentals"
+    },
+    {
+      "time": "13:00-15:00",
+      "course": "English I"
+    }
+  ]
+}
